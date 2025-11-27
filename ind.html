@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tech Awareness — Home</title>
+ 
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+        <div class="brand" onclick="showPage('home')">Tech Awareness</div>
+        
+        <div class="search-box">
+            <input type="text" id="searchInput" class="search-input" placeholder="Search topics (e.g. AI, Crypto)..." onkeyup="filterContent()">
+            <button class="search-btn" onclick="filterContent()">Search</button>
+        </div>
+
+        <button class="login-btn" onclick="openLogin()">Log In</button>
+    </div>
+  </header>
+
+  <nav>
+    <a onclick="showPage('home')" id="nav-home" class="active">Home</a>
+    <a onclick="showPage('ai')" id="nav-ai">Artificial Intelligence</a>
+    <a onclick="showPage('sec')" id="nav-sec">Cybersecurity</a>
+    <a onclick="showPage('cloud')" id="nav-cloud">Cloud Computing</a>
+    <a onclick="showPage('blockchain')" id="nav-blockchain">Blockchain</a>
+    <a onclick="showPage('iot')" id="nav-iot">IoT</a>
+  </nav>
+
+  
+  <div id="page-home" class="page-section active">
+      
+      <section class="full-width-hero">
+          <div class="hero-container">
+            <h1>Master the Digital Future</h1>
+            <p>Your simplified guide to understanding Artificial Intelligence, Cybersecurity, Blockchain and more.</p>
+            <div class="hero-ctas">
+                <a class="btn primary" onclick="showPage('ai')">Start Learning</a>
+                <a class="btn" onclick="showPage('blockchain')">Explore Crypto</a>
+            </div>
+          </div>
+      </section>
+
+      <div class="trending-bar">
+          <div class="trending-wrapper">
+              <span class="trending-item"><span class="trending-label">New</span> Bitcoin hits new 2025 High</span>
+              <span class="trending-item"><span class="trending-label">Trending</span> Smart Homes are getting smarter</span>
+              <span class="trending-item"><span class="trending-label">Hot</span> Python vs Java for 2025</span>
+              <span class="trending-item"><span class="trending-label">Alert</span> Major Cloud Outage Report</span>
+              <span class="trending-item"><span class="trending-label">Guide</span> How to Secure Your Home WiFi</span>
+          </div>
+      </div>
+
+      <div class="layout">
+        
+        <main class="content">
+          <h2 class="section-title">Latest Articles</h2>
+          
+          <section class="cards-grid" id="articleGrid">
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=600&q=80" alt="AI"/>
+              <div class="card-content">
+                  <h3>Understanding Artificial Intelligence</h3>
+                  <p>AI is no longer science fiction. Discover how neural networks are reshaping industries from healthcare to finance.</p>
+                  <a class="read-more" onclick="showPage('ai')">Read Article →</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=600&q=80" alt="Cybersecurity"/>
+              <div class="card-content">
+                  <h3>The Basics of Cybersecurity</h3>
+                  <p>With cyber attacks on the rise, learning how to protect digital assets is a critical skill for everyone.</p>
+                  <a class="read-more" onclick="showPage('sec')">Read Article →</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1621504450168-38f6473118e6?auto=format&fit=crop&w=600&q=80" alt="Blockchain"/>
+              <div class="card-content">
+                  <h3>Blockchain & Crypto</h3>
+                  <p>Understand the technology behind Bitcoin and Ethereum. What is a decentralized ledger?</p>
+                  <a class="read-more" onclick="showPage('blockchain')">Read Article →</a>
+              </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=600&q=80" alt="IoT"/>
+                <div class="card-content">
+                    <h3>Internet of Things (IoT)</h3>
+                    <p>From smart fridges to connected cars. How everyday objects are connecting to the internet.</p>
+                    <a class="read-more" onclick="showPage('iot')">Read Article →</a>
+                </div>
+            </article>
+
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80" alt="Cloud"/>
+              <div class="card-content">
+                  <h3>Introduction to Cloud Computing</h3>
+                  <p>Why buy servers when you can rent them? Explore the power of scalable computing on demand.</p>
+                  <a class="read-more" onclick="showPage('cloud')">Read Article →</a>
+              </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="Robotics"/>
+                <div class="card-content">
+                    <h3>Future Tech: Robotics</h3>
+                    <p>Coming soon: How automation and robotics are working alongside humans in the modern workforce.</p>
+                    <a class="read-more">Coming Soon</a>
+                </div>
+              </article>
+          </section>
+
+     
+          <div class="deals-section">
+              <h2 class="section-title">Tech Deals & Seller News</h2>
+              <p>Exclusive offers from our partner sellers.</p>
+              
+              <div class="deal-item">
+                  <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&w=100&q=80" style="border-radius:5px">
+                  <div style="flex-grow:1">
+                      <strong>Pro Gaming Headset - Wireless</strong><br>
+                      <span style="font-size:0.9rem; color:#666">Sold by: TechGear World</span>
+                  </div>
+                  <div class="deal-price">$49.99</div>
+                  <button class="btn primary" style="padding: 5px 15px; font-size: 0.8rem">View</button>
+              </div>
+
+              <div class="deal-item">
+                  <img src="https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=100&q=80" style="border-radius:5px">
+                  <div style="flex-grow:1">
+                      <strong>Ultra-Slim Laptop Stand</strong><br>
+                      <span style="font-size:0.9rem; color:#666">Sold by: OfficeEssentials</span>
+                  </div>
+                  <div class="deal-price">$24.50</div>
+                  <button class="btn primary" style="padding: 5px 15px; font-size: 0.8rem">View</button>
+              </div>
+          </div>
+        </main>
+
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h3>About Tech Awareness</h3>
+                <p style="font-size: 0.9rem; color: #666;">
+                    We translate complex tech jargon into simple, readable guides for students and beginners. Founded in 2025.
+                </p>
+            </div>
+
+            <div class="sidebar-widget">
+              <h3>Popular Topics</h3>
+              <ul class="sidebar-links">
+                <li><a onclick="showPage('ai')">Machine Learning <span>(12)</span></a></li>
+                <li><a onclick="showPage('blockchain')">Crypto Trading <span>(9)</span></a></li>
+                <li><a onclick="showPage('sec')">Network Security <span>(8)</span></a></li>
+                <li><a onclick="showPage('iot')">Smart Homes <span>(6)</span></a></li>
+              </ul>
+            </div>
+
+            <div class="sidebar-widget">
+                <h3>Tags</h3>
+                <div class="tags-container">
+                    <a href="#" class="tag">Coding</a>
+                    <a href="#" class="tag">Python</a>
+                    <a href="#" class="tag">Crypto</a>
+                    <a href="#" class="tag">Bitcoin</a>
+                    <a href="#" class="tag">IoT</a>
+                    <a href="#" class="tag">Gadgets</a>
+                </div>
+            </div>
+        </aside>
+
+      </div>
+
+      <section class="newsletter-section">
+        <div class="newsletter-box">
+            <h2>Subscribe to Seller News</h2>
+            <p>Get the latest product drops and tech news from top sellers delivered to your Gmail.</p>
+            
+            <div class="seller-news-box">
+                <h3><span style="color:var(--gmail-red)">Gmail</span> Alerts Subscription</h3>
+                <input type="email" placeholder="Enter your gmail address..." style="width:100%; padding:12px; margin-bottom:15px; border:1px solid #ccc; border-radius:4px;">
+                <button class="gmail-btn">
+                    Subscribe via Gmail
+                </button>
+            </div>
+        </div>
+      </section>
+  </div>
+
+
+  <div id="page-ai" class="page-section">
+      <div class="layout">
+          <main class="content">
+            <div class="card">
+                <div class="card-content">
+                    <h1 id="ai-overview">Artificial Intelligence (AI)</h1>
+                    <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1000&q=80" class="topic-image" alt="Artificial Intelligence" />
+                    <p>Artificial Intelligence (AI) is the development of computer systems capable of performing tasks that normally require human intelligence.</p>
+                    <h2 id="ai-types">Types of AI</h2>
+                    <ul>
+                        <li><strong>Narrow AI:</strong> AI designed for one specific task.</li>
+                        <li><strong>General AI:</strong> AI that can think like a human (still theoretical).</li>
+                    </ul>
+                </div>
+            </div>
+          </main>
+          <aside class="sidebar">
+              <div class="sidebar-widget">
+                  <h3>On this Page</h3>
+                  <ul class="sidebar-links">
+                    <li><a href="#ai-overview">Overview</a></li>
+                    <li><a href="#ai-types">Types of AI</a></li>
+                  </ul>
+              </div>
+          </aside>
+      </div>
+  </div>
+
+  <div id="page-sec" class="page-section">
+    <div class="layout">
+        <main class="content">
+          <div class="card">
+              <div class="card-content">
+                <h1>Cybersecurity</h1>
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=80" class="topic-image" alt="Cybersecurity" />
+                <p>Cybersecurity refers to the protection of computers, networks, and data from unauthorized access, attacks, or damage.</p>
+                <h2 id="sec-threats">Common Threats</h2>
+                <ul>
+                <li>Viruses & Malware</li>
+                <li>Phishing Scams</li>
+                <li>Ransomware</li>
+                </ul>
+            </div>
+          </div>
+        </main>
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h3>On this Page</h3>
+                <ul class="sidebar-links">
+                  <li><a href="#sec-threats">Common Threats</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+  </div>
+
+  <div id="page-cloud" class="page-section">
+    <div class="layout">
+        <main class="content">
+          <div class="card">
+              <div class="card-content">
+                <h1>Cloud Computing</h1>
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80" class="topic-image" alt="Cloud Computing" />
+                <p>Cloud computing allows users to store, access, and manage data and applications over the internet instead of using local devices.</p>
+            </div>
+          </div>
+        </main>
+    </div>
+  </div>
+
+
+  <div id="page-blockchain" class="page-section">
+    <div class="layout">
+        <main class="content">
+          <div class="card">
+              <div class="card-content">
+                <h1>Blockchain Technology</h1>
+                <img src="https://images.unsplash.com/photo-1621504450168-38f6473118e6?auto=format&fit=crop&w=1000&q=80" class="topic-image" alt="Blockchain" />
+                <p>Blockchain is a shared, immutable ledger that facilitates the process of recording transactions and tracking assets in a business network.</p>
+                
+                <h2>How it Works</h2>
+                <p>Each block contains data, its own hash, and the hash of the previous block. If data changes, the hash changes, alerting the network to tampering.</p>
+                
+                <h2>Key Uses</h2>
+                <ul>
+                    <li>Cryptocurrency (Bitcoin, Ethereum)</li>
+                    <li>Smart Contracts</li>
+                    <li>Supply Chain Tracking</li>
+                    <li>NFTs (Non-Fungible Tokens)</li>
+                </ul>
+            </div>
+          </div>
+        </main>
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h3>Topics</h3>
+                <ul class="sidebar-links">
+                  <li><a href="#">What is Crypto?</a></li>
+                  <li><a href="#">Mining Explained</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+  </div>
+
+
+  <div id="page-iot" class="page-section">
+    <div class="layout">
+        <main class="content">
+          <div class="card">
+              <div class="card-content">
+                <h1>Internet of Things (IoT)</h1>
+                <img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=1000&q=80" class="topic-image" alt="IoT" />
+                <p>The Internet of Things (IoT) describes the network of physical objects—"things"—that are embedded with sensors, software, and other technologies.</p>
+                
+                <h2>Examples in Daily Life</h2>
+                <ul>
+                    <li>Smart Thermostats (Nest, Ecobee)</li>
+                    <li>Wearable Health Monitors (Fitbit, Apple Watch)</li>
+                    <li>Connected Cars</li>
+                    <li>Smart Cities (Traffic management)</li>
+                </ul>
+            </div>
+          </div>
+        </main>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2025 Tech Awareness — For Educational Purposes</p>
+    <p style="font-size: 0.85rem; color: #999;">Designed with HTML & CSS</p>
+  </footer>
+
+
+  <div id="loginModal" class="modal">
+      <div class="modal-content">
+          <span class="close-btn" onclick="closeLogin()">&times;</span>
+          <h2>Welcome Back</h2>
+          <p class="muted">Sign in to access premium articles.</p>
+          <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="user@example.com">
+          </div>
+          <div class="form-group">
+              <label>Password</label>
+              <input type="password" placeholder="********">
+          </div>
+          <button class="submit-btn" onclick="closeLogin()">Sign In</button>
+      </div>
+  </div>
+
+  <script>
+
+    function showPage(pageId) {
+        const pages = document.querySelectorAll('.page-section');
+        pages.forEach(p => p.classList.remove('active'));
+        document.getElementById('page-' + pageId).classList.add('active');
+
+        const links = document.querySelectorAll('nav a');
+        links.forEach(l => l.classList.remove('active'));
+        document.getElementById('nav-' + pageId).classList.add('active');
+        window.scrollTo(0,0);
+    }
+
+
+    const modal = document.getElementById('loginModal');
+    function openLogin() { modal.style.display = 'flex'; }
+    function closeLogin() { modal.style.display = 'none'; }
+    window.onclick = function(event) { if (event.target == modal) { modal.style.display = "none"; } }
+
+
+    function filterContent() {
+        const input = document.getElementById('searchInput');
+        const filter = input.value.toUpperCase();
+        const articleGrid = document.getElementById('articleGrid');
+        const cards = articleGrid.getElementsByClassName('card');
+        showPage('home');
+        for (let i = 0; i < cards.length; i++) {
+            const title = cards[i].getElementsByTagName("h3")[0];
+            const txtValue = title.textContent || title.innerText;
+            if (txtValue.toUpperCase().indexOf(filter) > -1) {
+                cards[i].style.display = "";
+            } else {
+                cards[i].style.display = "none";
+            }
+        }
+    }
+  </script>
+
+</body>
+</html>
